@@ -1,0 +1,10 @@
+# Ignore generated files and local repository instructions.
+test/
+results/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+code/visualization/validate_figures.py
+/AGENTS.md
+/memory.md
+/storage.md
